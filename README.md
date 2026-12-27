@@ -1,4 +1,4 @@
-SnoserDs
+#SnoserDs
  Массовый репорт-бот для Discord на Python + aiohttp
 
 Консольный инструмент: пул аккаунтов в SQLite, шифрование
